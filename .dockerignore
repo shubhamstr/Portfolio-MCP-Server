@@ -1,6 +1,14 @@
 node_modules
 build
 .git
+.github
+.gitignore
 .env
+.env.*
 *.log
+*.md
+Dockerfile
+.dockerignore
+.vscode
+.idea
 
